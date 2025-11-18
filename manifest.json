@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "XPath Helper Bro",
+  "version": "1.0",
+  "description": "An assistant for writing and checking XPath expressions with result highlighting.",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open XPath Helper Bro"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["iframe.html", "iframe.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

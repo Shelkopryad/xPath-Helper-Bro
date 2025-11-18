@@ -1,0 +1,4 @@
+{
+  "name": "XPath Helper Bro",
+  "description": "A Chrome extension that helps testers and developers write and verify XPath expressions. It allows you to see the number of elements found in real time and highlights the only element found on the page."
+}
